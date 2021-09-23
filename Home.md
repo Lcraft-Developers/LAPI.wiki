@@ -1,2 +1,2 @@
-* [[Home in German|de-home]]
-* [[Home in English|internal-ref]]
+* [[Home in German|DE---Home]]
+* [[Home in English|EN---Home]]
