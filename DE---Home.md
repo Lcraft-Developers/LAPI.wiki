@@ -17,14 +17,39 @@ Außerdem welche Sachen man nicht benutzen sollte und wie man alles importiert.
 ### Finished APIs
 
 # APIs
+
+
+
 ## Main API/Plugin
-### How to use
-#### Start
-#### Utils
-#### Commands
-#### Listeners
-### Functions
-### Classes
+### Start
+How to use it
+
+### Utils
+Which Utils
+
+### Commands
+How to use Commands
+
+### Listeners
+How to use Listener
+
+
+
+
+
+
+
+## Lcraft Language API
+### Start
+How to use it
+### Utils
+Which Utils
+
+## Lcraft Permissions API
+### Start
+How to use it
+### Utils
+Which Utils
 
 
 
