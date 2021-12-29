@@ -8,17 +8,11 @@
       <th>Spigot</th>
       <th>Paper</th>
       <th>Pupur</th>
-      <th>BungeeCord</th>
-      <th>Waterfall</th>
-      <th>Velocity</th>
     </tr>
   </thead>
   <tbody>
     <tr>
       <td>1.16</td>
-      <th>:heavy_check_mark:</th>
-      <th>:heavy_check_mark:</th>
-      <th>:heavy_check_mark:</th>
       <th>:heavy_check_mark:</th>
       <th>:heavy_check_mark:</th>
       <th>:heavy_check_mark:</th>
@@ -30,9 +24,6 @@
       <th>:heavy_check_mark:</th>
       <th>:heavy_check_mark:</th>
       <th>:heavy_check_mark:</th>
-      <th>:heavy_check_mark:</th>
-      <th>:heavy_check_mark:</th>
-      <th>:heavy_check_mark:</th>
     </tr>
     <tr>
       <td>1.18</td>
@@ -40,6 +31,33 @@
       <th>:heavy_check_mark:</th>
       <th>:heavy_check_mark:</th>
       <th>:heavy_check_mark:</th>
+    </tr>
+  </tbody>
+</table>
+<table>
+  <thead>
+    <tr>
+      <th></th>
+      <th>BungeeCord</th>
+      <th>Waterfall</th>
+      <th>Velocity</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1.16</td>
+      <th>:heavy_check_mark:</th>
+      <th>:heavy_check_mark:</th>
+      <th>:heavy_check_mark:</th>
+    </tr>
+    <tr>
+      <td>1.17</td>
+      <th>:heavy_check_mark:</th>
+      <th>:heavy_check_mark:</th>
+      <th>:heavy_check_mark:</th>
+    </tr>
+    <tr>
+      <td>1.18</td>
       <th>:heavy_check_mark:</th>
       <th>:heavy_check_mark:</th>
       <th>:heavy_check_mark:</th>
