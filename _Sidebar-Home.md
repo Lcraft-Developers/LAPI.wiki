@@ -48,8 +48,9 @@
 </table>
 
 ## Help map
-- [Modules](https://github.com/Lcraft-Developers/Lcraft-APIs/wiki/Create-first-Module#setup)
+- [Setup Location](https://github.com/Lcraft-Developers/Lcraft-APIs/wiki/Create-first-Module#setup)
 - [module.yml](https://github.com/Lcraft-Developers/Lcraft-APIs/wiki/Create-first-Module#moduleyml)
+- [Module Class](https://github.com/Lcraft-Developers/Lcraft-APIs/wiki/Create-first-Module#moduleclass)
 - ModuleDescriptionFile
 - ModuleListenerManager
 - ModuleConfig
