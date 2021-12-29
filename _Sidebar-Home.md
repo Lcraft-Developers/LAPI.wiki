@@ -54,8 +54,8 @@
 - [ModuleDescriptionFile](https://github.com/Lcraft-Developers/Lcraft-APIs/wiki/ModuleDescriptionFile)
 - [Config](https://github.com/Lcraft-Developers/Lcraft-APIs/wiki/Config#Config)
 - [ModuleConfig](https://github.com/Lcraft-Developers/Lcraft-APIs/wiki/Config#ModuleConfig)
-- ModuleCommandManager
-- ModuleListenerManager
+- [ModuleCommandManager](https://github.com/Lcraft-Developers/Lcraft-APIs/wiki/ModuleManager#modulecommandmanager)
+- [ModuleListenerManager](https://github.com/Lcraft-Developers/Lcraft-APIs/wiki/ModuleManager#listenermanager)
 
 ### Commands
 - ModuleCommand
