@@ -1,1 +1,4 @@
-The ModuleDescriptionFile is a class, that stores information from the ModuleDescriptionFile([module.yml](https://github.com/Lcraft-Developers/Lcraft-APIs/wiki/Create-first-Module#moduleyml))
+The ModuleDescriptionFile is a class, that stores information from the ModuleDescriptionFile([module.yml](https://github.com/Lcraft-Developers/Lcraft-APIs/wiki/Create-first-Module#moduleyml)).
+In your module class you get it with the method getModuleDescriptionFile();
+When you create it, it needs the ModuleDescriptionFile([module.yml](https://github.com/Lcraft-Developers/Lcraft-APIs/wiki/Create-first-Module#moduleyml)) as variable. Then it checks with a method if it hasEnoughInformations. It looks for name, spigot-main or bungee-main, version, authors or author, description and requiried-modules. After this little check it sets all varibabels of himself to the information he got from the file. Also there are many getters, but no setters.
+![](https://i.ibb.co/F4mX1v7/moduledescriptionfile.png)
