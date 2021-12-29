@@ -48,8 +48,8 @@
 </table>
 
 ## Help map
-- Modules
-- module.yml
+- [Modules](google.com)
+- [module.yml](google.com)
 - ModuleDescriptionFile
 - ModuleListenerManager
 - ModuleConfig
