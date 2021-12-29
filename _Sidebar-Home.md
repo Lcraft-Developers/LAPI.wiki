@@ -48,8 +48,8 @@
 </table>
 
 ## Help map
-- [Modules](google.com)
-- [module.yml](google.com)
+- [Modules](https://github.com/Lcraft-Developers/Lcraft-APIs/wiki/Create-first-Module#setup)
+- [module.yml](https://github.com/Lcraft-Developers/Lcraft-APIs/wiki/Create-first-Module#moduleyml)
 - ModuleDescriptionFile
 - ModuleListenerManager
 - ModuleConfig
