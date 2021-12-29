@@ -34,3 +34,12 @@ You can set author and authors, in the end it is an ArrayList that counts both t
 At the required-modules you can name all Modules you use. You have to have these required modules, but you can also add others.
 
 ## Module class
+We will explain how to create a class, but not how to create classes and import methods. So you need a little experience in this area because it is basic Java and programming knowledge.
+
+### Spigot
+![Spigot](https://i.ibb.co/5BYJ8gp/spigottest.png)
+That is a spigot module, you extend the class of "de.lcraft.api.minecraft.spigot.manager.Module", then you have to import the onEnable() and onDisable() Methods. You can get the CommandManager with [getCommandManager();](google.com) and the [ListenerManager](google.com) with getListenerManager().
+
+### BungeeCord
+![BungeeCord](https://i.ibb.co/FWbcJRJ/bungeetest.png)
+That is a bungeecord module, you extend the class of "de.lcraft.api.minecraft.bungee.manager.Module", then you have to import the onEnable() and onDisable() Methods. You can get the CommandManager with [getCommandManager();](google.com) and the [ListenerManager](google.com) with getListenerManager()
