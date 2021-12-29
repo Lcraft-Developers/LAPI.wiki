@@ -3,7 +3,7 @@
 <table>
   <thead>
     <tr>
-      <th></th>
+      <th>Servers</th>
       <th>Bukkit</th>
       <th>Spigot</th>
       <th>Paper</th>
@@ -37,7 +37,7 @@
 <table>
   <thead>
     <tr>
-      <th></th>
+      <th>Proxies</th>
       <th>BungeeCord</th>
       <th>Waterfall</th>
       <th>Velocity</th>
