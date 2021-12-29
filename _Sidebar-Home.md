@@ -55,7 +55,7 @@
 - [Config](https://github.com/Lcraft-Developers/Lcraft-APIs/wiki/Config#Config)
 - [ModuleConfig](https://github.com/Lcraft-Developers/Lcraft-APIs/wiki/Config#ModuleConfig)
 - [ModuleCommandManager](https://github.com/Lcraft-Developers/Lcraft-APIs/wiki/ModuleManager#modulecommandmanager)
-- [ModuleListenerManager](https://github.com/Lcraft-Developers/Lcraft-APIs/wiki/ModuleManager#listenermanager)
+- [ModuleListenerManager](https://github.com/Lcraft-Developers/Lcraft-APIs/wiki/ModuleManager#modulelistenermanager)
 
 ### Commands
 - ModuleCommand
