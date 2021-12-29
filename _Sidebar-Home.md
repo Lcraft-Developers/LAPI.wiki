@@ -61,7 +61,14 @@
 - [ModuleCommand](https://github.com/Lcraft-Developers/Lcraft-APIs/wiki/ModuleManager#modulecommand)
 - [ModuleSubCommand](https://github.com/Lcraft-Developers/Lcraft-APIs/wiki/ModuleManager#modulesubcommand)
 
-### Improved Bukkit classes
+### Improved Bukkit classes/utils
+- LPlayer
+- CraftingRecipes
+- Inventorys
+- ItemBuilders
+- Other Utils
+
+### Improved BungeeCord classes/utils
 - LPlayer
 
 ### Utils
