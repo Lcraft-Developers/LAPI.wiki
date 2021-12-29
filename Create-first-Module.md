@@ -1,6 +1,3 @@
-# Create first module
-Do you want to make your first module?
-
 ## Setup
 Go into your InteliJ Proyekt
 Select File > Project Structure
