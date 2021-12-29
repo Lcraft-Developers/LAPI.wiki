@@ -1,1 +1,1 @@
-The ModuleDescriptionFile is a class, that stores information from the ModuleDescriptionFile([module.yml](google.com))
+The ModuleDescriptionFile is a class, that stores information from the ModuleDescriptionFile([module.yml](https://github.com/Lcraft-Developers/Lcraft-APIs/wiki/Create-first-Module#moduleyml))
