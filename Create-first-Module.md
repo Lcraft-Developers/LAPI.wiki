@@ -1,12 +1,12 @@
 ## Setup
-Go into your InteliJ Proyekt
-Select File > Project Structure
-Go on Libraries
-Go on the + and then Java
-Select the Lcraft API File
-Select your projekt to add it on
-You can select multimodules with CLR
-The press "OK"
+Go into your InteliJ Proyekt <br>
+Select File > Project Structure <br>
+Go on Libraries <br>
+Go on the + and then Java <br>
+Select the Lcraft API File <br>
+Select your projekt to add it on <br>
+You can select multimodules with CLR <br>
+The press "OK" <br>
 
 ## module.yml
 Please follow 1 to 1 this order of the objects
