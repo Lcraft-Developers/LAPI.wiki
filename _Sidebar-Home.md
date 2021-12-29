@@ -56,8 +56,8 @@
 - [ModuleConfig](Config#ModuleConfig)
 - [ModuleCommandManager](ModuleManager#modulecommandmanager)
 - [ModuleListenerManager](ModuleManager#modulelistenermanager)
-- [PermissionsManager]()
-- [LanguagesManager]()
+- [PermissionsManager](Permission-and-Language-API-Ingreation#permissionsmanager)
+- [LanguagesManager](Permission-and-Language-API-Ingreation#languagesmanager)
 
 ### Commands
 - [ModuleCommand](https://github.com/Lcraft-Developers/Lcraft-APIs/wiki/ModuleManager#modulecommand)
