@@ -56,6 +56,8 @@
 - [ModuleConfig](Config#ModuleConfig)
 - [ModuleCommandManager](ModuleManager#modulecommandmanager)
 - [ModuleListenerManager](ModuleManager#modulelistenermanager)
+- [PermissionsManager]()
+- [LanguagesManager]()
 
 ### Commands
 - [ModuleCommand](https://github.com/Lcraft-Developers/Lcraft-APIs/wiki/ModuleManager#modulecommand)
@@ -70,12 +72,6 @@
 
 ### Improved BungeeCord classes/utils
 - LPlayer
-
-### Utils
-- Config
-- ListenerManager
-- PermissionsManager
-- LanguagesManager
 
 ## Update Map
 ### Version 1.0.0
