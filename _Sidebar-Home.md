@@ -52,8 +52,8 @@
 - [module.yml](https://github.com/Lcraft-Developers/Lcraft-APIs/wiki/Create-first-Module#moduleyml)
 - [Module Class](https://github.com/Lcraft-Developers/Lcraft-APIs/wiki/Create-first-Module#module-class)
 - [ModuleDescriptionFile](https://github.com/Lcraft-Developers/Lcraft-APIs/wiki/ModuleDescriptionFile)
-- [Config](https://github.com/Lcraft-Developers/Lcraft-APIs/wiki/Config)
-- [ModuleConfig](https://github.com/Lcraft-Developers/Lcraft-APIs/wiki/ModuleConfig)
+- [Config](https://github.com/Lcraft-Developers/Lcraft-APIs/wiki/Config#Config)
+- [ModuleConfig](https://github.com/Lcraft-Developers/Lcraft-APIs/wiki/Config#ModuleConfig)
 - ModuleCommandManager
 - ModuleListenerManager
 
