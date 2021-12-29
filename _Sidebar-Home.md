@@ -48,14 +48,14 @@
 </table>
 
 ## Help map
-- [Setup Location](https://github.com/Lcraft-Developers/Lcraft-APIs/wiki/Create-first-Module#setup)
-- [module.yml](https://github.com/Lcraft-Developers/Lcraft-APIs/wiki/Create-first-Module#moduleyml)
-- [Module Class](https://github.com/Lcraft-Developers/Lcraft-APIs/wiki/Create-first-Module#module-class)
-- [ModuleDescriptionFile](https://github.com/Lcraft-Developers/Lcraft-APIs/wiki/ModuleDescriptionFile)
-- [Config](https://github.com/Lcraft-Developers/Lcraft-APIs/wiki/Config#Config)
-- [ModuleConfig](https://github.com/Lcraft-Developers/Lcraft-APIs/wiki/Config#ModuleConfig)
-- [ModuleCommandManager](https://github.com/Lcraft-Developers/Lcraft-APIs/wiki/ModuleManager#modulecommandmanager)
-- [ModuleListenerManager](https://github.com/Lcraft-Developers/Lcraft-APIs/wiki/ModuleManager#modulelistenermanager)
+- [Setup Location](Create-first-Module#setup)
+- [module.yml](Create-first-Module#moduleyml)
+- [Module Class](Create-first-Module#module-class)
+- [ModuleDescriptionFile](ModuleDescriptionFile)
+- [Config]Config#Config)
+- [ModuleConfig](Config#ModuleConfig)
+- [ModuleCommandManager](ModuleManager#modulecommandmanager)
+- [ModuleListenerManager](ModuleManager#modulelistenermanager)
 
 ### Commands
 - [ModuleCommand](https://github.com/Lcraft-Developers/Lcraft-APIs/wiki/ModuleManager#modulecommand)
