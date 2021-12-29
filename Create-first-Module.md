@@ -35,8 +35,8 @@ We will explain how to create a class, but not how to create classes and import 
 
 ### Spigot
 ![Spigot](https://i.ibb.co/5BYJ8gp/spigottest.png)
-That is a spigot module, you extend the class of "de.lcraft.api.minecraft.spigot.manager.Module", then you have to import the onEnable() and onDisable() Methods. You can get the CommandManager with [getCommandManager();](https://github.com/Lcraft-Developers/Lcraft-APIs/wiki/ModuleManager#modulecommandmanager) and the [ListenerManager](https://github.com/Lcraft-Developers/Lcraft-APIs/wiki/ModuleManager#modulelistenermanager) with getListenerManager().
+That is a spigot module, you extend the class of "de.lcraft.api.minecraft.spigot.manager.Module", then you have to import the onEnable() and onDisable() Methods. You can get the CommandManager with [getCommandManager();](ModuleManager#modulecommandmanager) and the [ListenerManager](ModuleManager#modulelistenermanager) with getListenerManager().
 
 ### BungeeCord
 ![BungeeCord](https://i.ibb.co/FWbcJRJ/bungeetest.png)
-That is a bungeecord module, you extend the class of "de.lcraft.api.minecraft.bungee.manager.Module", then you have to import the onEnable() and onDisable() Methods. You can get the CommandManager with [getCommandManager();](https://github.com/Lcraft-Developers/Lcraft-APIs/wiki/ModuleManager#modulecommandmanager) and the [ListenerManager](https://github.com/Lcraft-Developers/Lcraft-APIs/wiki/ModuleManager#modulelistenermanager) with getListenerManager()
+That is a bungeecord module, you extend the class of "de.lcraft.api.minecraft.bungee.manager.Module", then you have to import the onEnable() and onDisable() Methods. You can get the CommandManager with [getCommandManager();](ModuleManager#modulecommandmanager) and the [ListenerManager](ModuleManager#modulelistenermanager) with getListenerManager()
