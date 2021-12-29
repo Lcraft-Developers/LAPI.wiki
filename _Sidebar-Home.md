@@ -52,7 +52,7 @@
 - [module.yml](Create-first-Module#moduleyml)
 - [Module Class](Create-first-Module#module-class)
 - [ModuleDescriptionFile](ModuleDescriptionFile)
-- [Config]Config#Config)
+- [Config](Config)
 - [ModuleConfig](Config#ModuleConfig)
 - [ModuleCommandManager](ModuleManager#modulecommandmanager)
 - [ModuleListenerManager](ModuleManager#modulelistenermanager)
