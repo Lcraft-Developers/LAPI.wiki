@@ -58,8 +58,8 @@
 - [ModuleListenerManager](https://github.com/Lcraft-Developers/Lcraft-APIs/wiki/ModuleManager#modulelistenermanager)
 
 ### Commands
-- ModuleCommand
-- SubModuleCommand
+- [ModuleCommand](https://github.com/Lcraft-Developers/Lcraft-APIs/wiki/ModuleManager#modulecommand)
+- [SubModuleCommand](https://github.com/Lcraft-Developers/Lcraft-APIs/wiki/ModuleManager#modulesubcommand)
 
 ### Improved Bukkit classes
 - LPlayer
