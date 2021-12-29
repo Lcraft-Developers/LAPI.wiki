@@ -1,15 +1,51 @@
-# Lcraft APIs
-Welcome to the Lcraft API Wiki! Here you can find out all the details, classes, functions and why this API with its module system might be useful for you. We want to help you optimise and develop your code for your Minecraft plugin. 
-Such as:
-- Your code structure
-- Your order
-- That you need less classes for the same result
-We have programmed and set up a complete module system for Bungeecord and Bukkit plugins and are working all the time to make this even more optimised and easier.
-
+# [Lcraft API](test.de)
 ## Supports
-
-We currently support server types like Bukkit, Spigot, Purple, Paper and Paperspigot for version 1.18 1.17 and 1.16 for Java version 17.
-Also proxy types like BungeeCord, Waterfall and Velocity.
+<table>
+  <thead>
+    <tr>
+      <th></th>
+      <th>Bukkit</th>
+      <th>Spigot</th>
+      <th>Paper</th>
+      <th>Pupur</th>
+      <th>BungeeCord</th>
+      <th>Waterfall</th>
+      <th>Velocity</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1.16</td>
+      <th>:heavy_check_mark:</th>
+      <th>:heavy_check_mark:</th>
+      <th>:heavy_check_mark:</th>
+      <th>:heavy_check_mark:</th>
+      <th>:heavy_check_mark:</th>
+      <th>:heavy_check_mark:</th>
+      <th>:heavy_check_mark:</th>
+    </tr>
+    <tr>
+      <td>1.17</td>
+      <th>:heavy_check_mark:</th>
+      <th>:heavy_check_mark:</th>
+      <th>:heavy_check_mark:</th>
+      <th>:heavy_check_mark:</th>
+      <th>:heavy_check_mark:</th>
+      <th>:heavy_check_mark:</th>
+      <th>:heavy_check_mark:</th>
+    </tr>
+    <tr>
+      <td>1.18</td>
+      <th>:heavy_check_mark:</th>
+      <th>:heavy_check_mark:</th>
+      <th>:heavy_check_mark:</th>
+      <th>:heavy_check_mark:</th>
+      <th>:heavy_check_mark:</th>
+      <th>:heavy_check_mark:</th>
+      <th>:heavy_check_mark:</th>
+    </tr>
+  </tbody>
+</table>
 
 ## Help map
 - Modules
