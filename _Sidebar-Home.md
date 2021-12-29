@@ -51,7 +51,7 @@
 - [Setup Location](https://github.com/Lcraft-Developers/Lcraft-APIs/wiki/Create-first-Module#setup)
 - [module.yml](https://github.com/Lcraft-Developers/Lcraft-APIs/wiki/Create-first-Module#moduleyml)
 - [Module Class](https://github.com/Lcraft-Developers/Lcraft-APIs/wiki/Create-first-Module#module-class)
-- ModuleDescriptionFile
+- [ModuleDescriptionFile](https://github.com/Lcraft-Developers/Lcraft-APIs/wiki/ModuleDescriptionFile)
 - ModuleConfig
 - ModuleCommandManager
 - ModuleListenerManager
