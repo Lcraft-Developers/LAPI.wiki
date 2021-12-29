@@ -1,0 +1,1 @@
+The ModuleDescriptionFile is a class, that stores information from the ModuleDescriptionFile([module.yml](google.com))
