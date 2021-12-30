@@ -6,7 +6,7 @@ Such as:
 - That you need less classes for the same result
 We have programmed and set up a complete module system for Bungeecord and Bukkit plugins and are working all the time to make this even more optimised and easier.
 
-## First Setup
+## First Steps
 
 ### Setup
 Go into your InteliJ Proyekt <br>
@@ -51,6 +51,8 @@ That is a spigot module, you extend the class of "de.lcraft.api.minecraft.spigot
 ![BungeeCord](https://i.ibb.co/FWbcJRJ/bungeetest.png)
 That is a bungeecord module, you extend the class of "de.lcraft.api.minecraft.bungee.manager.Module", then you have to import the onEnable() and onDisable() Methods. You can get the CommandManager with [getCommandManager();](ModuleManager#modulecommandmanager) and the [ListenerManager](ModuleManager#modulelistenermanager) with getListenerManager()
 
+## Explanation
+
 ### Config
 The Config is a class, that can create config files. There are three constructures:
 ```
@@ -71,3 +73,10 @@ When the path exists
 
 ### ModuleConfig
 The ModuleConfig is a [Config](Config#Config) that differs only with the composition. The only new thing about ModuleConfig is that you can specify your module and the config is created in the module folder.
+
+### ModuleDescriptionFile
+
+The ModuleDescriptionFile is a class, that stores information from the ModuleDescriptionFile([module.yml](https://github.com/Lcraft-Developers/Lcraft-APIs/wiki/Create-first-Module#moduleyml)).
+In your module class you get it with the method getModuleDescriptionFile();
+When you create it, it needs the ModuleDescriptionFile([module.yml](https://github.com/Lcraft-Developers/Lcraft-APIs/wiki/Create-first-Module#moduleyml)) as variable. Then it checks with a method if it hasEnoughInformations. It looks for name, spigot-main or bungee-main, version, authors or author, description and requiried-modules. After this little check it sets all varibabels of himself to the information he got from the file. Also there are many getters, but no setters.
+![](https://i.ibb.co/F4mX1v7/moduledescriptionfile.png)
