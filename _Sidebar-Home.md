@@ -1,4 +1,5 @@
-# [Lcraft API](https://github.com/Lcraft-Developers/Lcraft-APIs/wiki)
+# [Lcraft API - EN](https://github.com/Lcraft-Developers/Lcraft-APIs/wiki)
+# [Lcraft API - DE](https://github.com/Lcraft-Developers/Lcraft-APIs/wiki)
 ## Supports
 <table>
   <thead>
